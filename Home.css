@@ -1,16 +1,16 @@
 @font-face {
     font-family: pp;
-    src: url(/Fonts/POPPINS-REGULAR.TTF);
+    src: url(./Fonts/POPPINS-REGULAR.TTF);
 }
 
 @font-face {
     font-family: pp-bold;
-    src: url(/Fonts/POPPINS-BOLD.TTF);
+    src: url(./Fonts/POPPINS-BOLD.TTF);
 }
 
 @font-face {
     font-family: pp-semi-bold;
-    src: url(/Fonts/POPPINS-SEMIBOLD.TTF);
+    src: url(./Fonts/POPPINS-SEMIBOLD.TTF);
 }
 
 html{
